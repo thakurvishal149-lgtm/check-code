@@ -8,7 +8,7 @@ from rdkit.Chem import AllChem
 import joblib
 
 # Load the trained model cleanly
-model = joblib.load('/content/best_model.pkl')
+model = joblib.load('best_model.pkl')
 
 # Same fingerprint function
 def smiles_to_fingerprint(smiles):
