@@ -7,7 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1WRknkGGDKjE4-i2CCRn0g6EtqhPjvkbR
 """
 
-!pip install streamlit rdkit
 
 # app.py
 import streamlit as st
