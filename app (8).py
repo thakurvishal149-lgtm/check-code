@@ -37,7 +37,12 @@ def smiles_to_features(smiles):
         rdMolDescriptors.CalcTPSA(mol)
     ]], dtype=np.float32)
 
-    # Scale descriptors using original scaler
+        # Debug information
+    st.write("Scaler fitted:", hasattr(scaler, "mean_"))
+    st.write("Descriptor shape:", descriptors.shape)
+    st.write("Scaler features:", scaler.n_features_in_)
+
+    # Scale descriptors
     scaled_descriptors = scaler.transform(descriptors)[0]
 
     # Combine fingerprints + descriptors
