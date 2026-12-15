@@ -1,3 +1,9 @@
 rdkit
-scikit-learn
 joblib
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+Gradient Boosting
