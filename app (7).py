@@ -9,7 +9,7 @@ from rdkit.Chem import AllChem, Descriptors, Lipinski, rdMolDescriptors
 # Load trained model and scaler
 # --------------------------------
 model = joblib.load("best_model.pkl")
-scaler = joblib.load("scaler(1).pkl")
+scaler = joblib.load("scaler.pkl")
 
 # --------------------------------
 # Generate 2053 training features
