@@ -5,3 +5,4 @@ RDKit: 2026.09.3
 Joblib: 1.6.0
 SciPy: 1.16.3
 Matplotlib: 3.10.0
+Streamlit: 1.68.0
