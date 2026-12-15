@@ -1,9 +1,7 @@
-rdkit
-joblib
-scikit-learn
-pandas
-numpy
-scipy
-matplotlib
-seaborn
-streamlit
+Pandas: 2.2.3
+NumPy: 2.4.6
+Scikit-learn: 1.6.1
+RDKit: 2026.09.3
+Joblib: 1.6.0
+SciPy: 1.16.3
+Matplotlib: 3.10.0
