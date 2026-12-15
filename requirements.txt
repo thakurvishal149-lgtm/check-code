@@ -6,4 +6,4 @@ numpy
 scipy
 matplotlib
 seaborn
-Gradient Boosting
+streamlit
